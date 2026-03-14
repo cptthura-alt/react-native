@@ -32,15 +32,15 @@
     "nullthrows": "^1.1.1",
     "open": "^7.0.3",
     "selfsigned": "^2.4.1",
-    "serve-static": "^1.13.1",
-    "ws": "^6.2.2"
+    "serve-static": "^2.2.1",
+    "ws": "^8.19.0"
   },
   "engines": {
     "node": ">=18"
   },
   "devDependencies": {
     "data-uri-to-buffer": "^6.0.1",
-    "undici": "^5.27.2",
+    "undici": "^7.24.1",
     "wait-for-expect": "^3.0.2"
   }
 }
